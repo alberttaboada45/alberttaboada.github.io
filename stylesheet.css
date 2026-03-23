@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+body {
+  background-color: #f3f6fb;
+  font-family: 'Inter', sans-serif;
+  color: #1f2937;
+  margin: 0;
+  padding: 30px 15px;
+  line-height: 1.8;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.name {
+  font-size: 52px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 25px;
+  margin-top: 10px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 18px;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+p {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 18px;
+  max-width: 720px;
+}
+
+strong {
+  display: block;
+  font-size: 20px;
+  color: #111827;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+table {
+  background-color: white;
+}
+
+body > table {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 35px;
+}
+
+td {
+  padding: 10px 0;
+}
